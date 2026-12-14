@@ -21,7 +21,7 @@ AICU AIDX Lab では、お客様、開発者、クリエイティブAI分野の�
 - [画像生成AIクリエイター仕草（v.1.0）](creative-ai-creator-shigusa-v2024.md)（旧版）
 - [Generative AI Creator's Code of Conduct (v.2025 Edition, archived)](creative-ai-creator-conduct-v2025.md)（旧版）
 - [AICUメディアポリシー / AICU Media Policy (v.2026)](media-policy.md)（原本: https://corp.aicu.ai/media-policy ）
-- [プライバシーポリシー / Privacy Policy](privacy-policy-ja.md)（原本: https://corp.aicu.ai/ja/privacy ）
+- [プライバシーポリシー](privacy-policy-ja.md)
 - [アクセシビリティに関する声明](accessibility-statement.md)
 
 ### AICU.jp のサービス規約

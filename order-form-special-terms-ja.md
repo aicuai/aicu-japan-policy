@@ -24,6 +24,6 @@
 
 > 業務遂行にあたっては「つくる人をつくる」というビジョンのもと、各種法令、プライバシーポリシー、メディアポリシー、生成AIクリエイター仕草（行動指針）を遵守の上、受諾意思をメールでご返信ください。
 >
-> - プライバシーポリシー: https://corp.aicu.ai/ja/privacy
+> - プライバシーポリシー: https://aicu.jp/policy/privacy/
 > - メディアポリシー: https://corp.aicu.ai/media-policy
 > - 生成AIクリエイター仕草（行動指針）: https://github.com/aicuai/aicu-japan-policy/blob/main/creative-ai-creator-shigusa.md
