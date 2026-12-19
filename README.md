@@ -35,6 +35,7 @@ AICU AIDX Lab では、お客様、開発者、クリエイティブAI分野の�
 - [AIレンタルプラン約款 v1.2](terms-rental-ja.md)
 - [AICU AISA（AIセキュリティ外部診断）利用規約（ベータ版）](aisa-terms-ja.md)
 - [AiCuty キャラクター利用ガイドライン](terms-aicuty-guideline.md)
+- [AICU pub 掲載基準・コミュニティパートナー条件（案）](pub-partner-terms-ja.md)（未施行・aicu.jp/policy には未公開）
 
 ### モデルライセンス・限定コンテンツ
 
